@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b14">
-  <meta name="description" content="Download Parcel Hero, an Android game developed by SR.">
+  <meta name="description" content="Parcel Hero - Official Android Game by SR">
   <title>PARCEL HERO | Official Game</title>
 
   <style>
@@ -31,7 +31,8 @@
       justify-content: space-between;
       align-items: center;
       padding: 22px 8%;
-      border-bottom: 1px solid #222938;
+      border-bottom: 1px solid #252b39;
+      background: #080b14;
     }
 
     .logo {
@@ -44,7 +45,7 @@
     nav a {
       color: #ddd;
       text-decoration: none;
-      margin-left: 25px;
+      margin-left: 22px;
       font-size: 14px;
     }
 
@@ -60,27 +61,26 @@
       text-align: center;
       padding: 80px 20px;
       background:
-        radial-gradient(ellipse at center, #30200d 0%, #111522 42%, #080b14 75%);
-      position: relative;
+        radial-gradient(ellipse at center, #39240c 0%, #151a29 45%, #080b14 80%);
     }
 
     .hero-content {
-      max-width: 800px;
+      max-width: 850px;
     }
 
     .tag {
       color: #ffb52e;
       border: 1px solid #ffb52e;
       display: inline-block;
-      padding: 9px 18px;
+      padding: 10px 20px;
       border-radius: 30px;
       font-size: 12px;
       letter-spacing: 2px;
-      margin-bottom: 25px;
+      margin-bottom: 28px;
     }
 
     h1 {
-      font-size: clamp(48px, 9vw, 90px);
+      font-size: clamp(48px, 9vw, 95px);
       font-weight: 1000;
       line-height: 1;
       letter-spacing: -3px;
@@ -93,33 +93,34 @@
     .hero p {
       color: #b9c0cf;
       font-size: 18px;
-      line-height: 1.7;
-      margin: 25px auto 35px;
-      max-width: 600px;
+      line-height: 1.8;
+      margin: 28px auto 38px;
+      max-width: 620px;
     }
 
     .download-btn {
       display: inline-block;
-      background: linear-gradient(135deg, #ffca43, #ff7b18);
+      background: linear-gradient(135deg, #ffca43, #ff7918);
       color: #15100a;
-      padding: 17px 35px;
+      padding: 18px 35px;
       border-radius: 9px;
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 900;
       text-decoration: none;
-      box-shadow: 0 0 30px #ff9a253d;
-      transition: 0.25s;
+      box-shadow: 0 0 30px #ff9a2540;
+      transition: 0.3s;
     }
 
     .download-btn:hover {
-      transform: translateY(-4px);
+      transform: translateY(-5px);
       box-shadow: 0 0 40px #ff9a2580;
     }
 
     .version {
-      color: #7f899d;
+      color: #8791a5;
       font-size: 12px;
-      margin-top: 18px;
+      margin-top: 20px;
+      letter-spacing: 1px;
     }
 
     section {
@@ -138,7 +139,7 @@
 
     .section-desc {
       color: #929caf;
-      line-height: 1.7;
+      line-height: 1.8;
       max-width: 600px;
       margin: 0 auto 45px;
     }
@@ -146,38 +147,38 @@
     .features {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      max-width: 1050px;
+      gap: 22px;
+      max-width: 1100px;
       margin: auto;
     }
 
     .feature {
       background: #111827;
       border: 1px solid #252e3e;
-      padding: 32px 22px;
+      padding: 35px 22px;
       border-radius: 15px;
       transition: 0.3s;
     }
 
     .feature:hover {
-      transform: translateY(-6px);
+      transform: translateY(-7px);
       border-color: #ffb52e;
     }
 
-    .feature .emoji {
-      font-size: 38px;
-      margin-bottom: 18px;
+    .emoji {
+      font-size: 42px;
+      margin-bottom: 20px;
     }
 
     .feature h3 {
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       color: #ffbf42;
     }
 
     .feature p {
       color: #9ba6b8;
       font-size: 14px;
-      line-height: 1.7;
+      line-height: 1.8;
     }
 
     .download-section {
@@ -187,29 +188,30 @@
     .download-card {
       max-width: 650px;
       margin: auto;
-      padding: 45px 25px;
+      padding: 50px 25px;
       background: #111827;
       border: 1px solid #ffb52e55;
       border-radius: 20px;
     }
 
     .download-card h2 {
-      font-size: 30px;
-      margin-bottom: 15px;
+      font-size: 32px;
+      margin-bottom: 18px;
     }
 
     .download-card p {
       color: #a8b1c1;
-      line-height: 1.7;
-      margin-bottom: 28px;
+      line-height: 1.8;
+      margin-bottom: 30px;
     }
 
     footer {
       text-align: center;
-      padding: 30px 15px;
+      padding: 35px 15px;
       color: #758096;
       font-size: 13px;
       border-top: 1px solid #222938;
+      line-height: 1.8;
     }
 
     footer strong {
@@ -219,19 +221,25 @@
     @media (max-width: 600px) {
       header {
         padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
       }
 
       nav a {
-        margin-left: 12px;
-        font-size: 12px;
+        margin-left: 0;
+        margin-right: 12px;
       }
 
       .hero {
-        min-height: 570px;
+        min-height: 560px;
       }
 
       section {
         padding: 65px 6%;
+      }
+
+      .section-title {
+        font-size: 29px;
       }
     }
   </style>
@@ -241,6 +249,7 @@
 
   <header>
     <div class="logo">📦 PARCEL HERO</div>
+
     <nav>
       <a href="#home">Home</a>
       <a href="#features">Features</a>
@@ -249,64 +258,84 @@
   </header>
 
   <main>
+
     <section class="hero" id="home">
       <div class="hero-content">
+
         <div class="tag">THE OFFICIAL GAME</div>
 
         <h1>PARCEL <span>HERO</span></h1>
 
         <p>
-          Get ready for the adventure.
-          Discover Parcel Hero, take on the challenge,
-          and enjoy the experience.
+          Get ready for the adventure!
+          Discover Parcel Hero, take on the challenge
+          and enjoy an exciting gaming experience.
         </p>
 
         <a class="download-btn"
-           href="https://github.com/SABARI-SR-07/Parcel_hero/releases/download/v1.0.0/ParcelHero.apk"
-           download>
+           href="https://github.com/SABARI-SR-07/Parcel_hero/releases/download/v1.0.0/ParcelHero.apk">
           ⬇ DOWNLOAD FOR ANDROID
         </a>
 
-        <div class="version">VERSION 1.0.0 · ANDROID APK</div>
+        <div class="version">
+          VERSION 1.0.0 · ANDROID APK
+        </div>
+
       </div>
     </section>
 
     <section id="features">
-      <h2 class="section-title">WHY <span>PARCEL HERO?</span></h2>
+
+      <h2 class="section-title">
+        WHY <span>PARCEL HERO?</span>
+      </h2>
 
       <p class="section-desc">
         Enter the world of Parcel Hero and experience
-        the game created by an independent developer.
+        a game developed by an independent developer.
       </p>
 
       <div class="features">
+
         <div class="feature">
           <div class="emoji">🎮</div>
           <h3>Gaming Experience</h3>
-          <p>Enjoy the Parcel Hero game experience on your Android device.</p>
+          <p>
+            Enjoy the Parcel Hero gaming experience
+            on your Android device.
+          </p>
         </div>
 
         <div class="feature">
           <div class="emoji">🚀</div>
           <h3>Start Your Adventure</h3>
-          <p>Download the game and discover what awaits you.</p>
+          <p>
+            Download the game and discover
+            what awaits you.
+          </p>
         </div>
 
         <div class="feature">
           <div class="emoji">📱</div>
           <h3>Android Download</h3>
-          <p>Get the APK from the official GitHub release.</p>
+          <p>
+            Get the APK directly from the
+            official GitHub release.
+          </p>
         </div>
+
       </div>
     </section>
 
     <section class="download-section" id="download">
+
       <div class="download-card">
+
         <h2>READY TO PLAY?</h2>
 
         <p>
           Download Parcel Hero version 1.0.0
-          and start your adventure today.
+          and start your adventure today!
         </p>
 
         <a class="download-btn"
@@ -314,14 +343,20 @@
           DOWNLOAD PARCEL HERO
         </a>
 
-        <div class="version">DEVELOPED BY SR</div>
+        <div class="version">
+          DEVELOPED BY SR
+        </div>
+
       </div>
     </section>
+
   </main>
 
   <footer>
-    © 2026 <strong>PARCEL HERO</strong> · Developed by SR
-    <br><br>
+    © 2026 <strong>PARCEL HERO</strong>
+    <br>
+    Developed by SR
+    <br>
     All rights reserved.
   </footer>
 
